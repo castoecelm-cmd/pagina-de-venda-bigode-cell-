@@ -30,14 +30,13 @@ export default function App() {
             <li><a href="#diferenciais" className="hover:text-[#00e87a] transition-colors">Diferenciais</a></li>
             <li><a href="#orcamento" className="hover:text-[#00e87a] transition-colors">Orçamento</a></li>
             <li><a href="#sistema" className="text-[#00e87a] font-bold hover:underline transition-colors flex items-center gap-1"><span className="w-2 h-2 rounded-full bg-[#00e87a] animate-pulse"></span> Sistema O.S. & PDV</a></li>
-            <li><a href="#agenda" className="hover:text-[#00e87a] transition-colors">Agendar</a></li>
-            <li><a href="#depoimentos" className="hover:text-[#00e87a] transition-colors">Depoimentos</a></li>
+                        <li><a href="#depoimentos" className="hover:text-[#00e87a] transition-colors">Depoimentos</a></li>
           </ul>
           <div className="flex items-center gap-4">
             <a href="#contato" className="hidden lg:inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium rounded-full border border-white/10 hover:bg-white/5 transition-colors">
               Contato
             </a>
-            <a href="https://wa.me/message/AJHSLCZL5JBWE1" target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-bold bg-[#00e87a] text-black rounded-full hover:bg-[#00e87a]/90 transition-transform hover:scale-105 active:scale-95 shadow-[0_0_20px_rgba(0,232,122,0.3)]">
+            <a href="https://wa.me/5511954968942" target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-bold bg-[#00e87a] text-black rounded-full hover:bg-[#00e87a]/90 transition-transform hover:scale-105 active:scale-95 shadow-[0_0_20px_rgba(0,232,122,0.3)]">
               <Phone className="w-4 h-4" />
               <span className="hidden sm:inline">WhatsApp / Ligar</span>
             </a>
@@ -66,13 +65,16 @@ export default function App() {
                 <em className="text-zinc-400 not-italic">de novo, hoje.</em>
               </h1>
               <p className="text-lg text-zinc-400 max-w-lg leading-relaxed">
-                Assistência técnica especializada em Vila Sílvia. Troca de tela, bateria e reparos avançados em até 1 hora. Qualidade que você vê, garantia que você confia.
+                Troca de tela, bateria e reparos em até 1 hora, em Vila Sílvia. Orçamento em 30 segundos e garantia de 90 dias.
               </p>
               
               <div className="flex flex-col sm:flex-row items-center gap-4 mt-2 w-full sm:w-auto">
-                <a href="https://wa.me/message/AJHSLCZL5JBWE1" target="_blank" rel="noreferrer" className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 text-base font-bold bg-[#00e87a] text-black rounded-full hover:bg-[#00e87a]/90 transition-transform hover:scale-105 shadow-[0_0_30px_rgba(0,232,122,0.25)]">
+                <a href="https://wa.me/5511954968942" target="_blank" rel="noreferrer" className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 text-base font-bold bg-[#00e87a] text-black rounded-full hover:bg-[#00e87a]/90 transition-transform hover:scale-105 shadow-[0_0_30px_rgba(0,232,122,0.25)]">
                   <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.66C14.25 3.66 16.31 4.51 17.87 6.07C19.42 7.63 20.28 9.7 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.53L5.08 16.24C4.31 14.94 3.91 13.44 3.91 11.91C3.91 7.37 7.6 3.66 12.05 3.66ZM17.38 15.21C17.3 15.1 17.13 15.04 16.94 14.96C16.73 14.86 15.74 14.36 15.55 14.29C15.38 14.22 15.25 14.19 15.13 14.36C15 14.56 14.65 14.96 14.54 15.08C14.43 15.2 14.31 15.21 14.13 15.13C13.94 15.04 13.33 14.84 12.61 14.2C12.04 13.69 11.66 13.07 11.54 12.86C11.42 12.66 11.53 12.55 11.62 12.46C11.7 12.38 11.81 12.24 11.9 12.14C11.99 12.04 12.02 11.97 12.08 11.84C12.14 11.72 12.11 11.61 12.06 11.51C12 11.41 11.62 10.48 11.47 10.1C11.31 9.71 11.15 9.77 11.04 9.77C10.94 9.77 10.83 9.76 10.71 9.76C10.59 9.76 10.39 9.81 10.23 9.99C10.06 10.17 9.59 10.61 9.59 11.51C9.59 12.41 10.25 13.28 10.34 13.4C10.44 13.52 11.67 15.42 13.55 16.23C14 16.42 14.35 16.54 14.63 16.63C15.06 16.77 15.46 16.75 15.78 16.7C16.13 16.65 16.87 16.25 17.02 15.83C17.18 15.41 17.18 15.04 17.13 14.96L17.38 15.21Z"/></svg>
                   Orçamento Rápido via WhatsApp
+                </a>
+                <a href="https://iridescent-choux-0d2fc8.netlify.app/" target="_blank" rel="noreferrer" className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 text-base font-bold bg-transparent text-zinc-100 rounded-full border border-white/20 hover:bg-white/5 transition-colors">
+                  Ver o sistema MultiOS
                 </a>
               </div>
               
@@ -159,20 +161,20 @@ export default function App() {
       </div>
 
       {/* SERVICES */}
-      <section id="servicos" className="py-24 bg-[#0a0b0d]">
+      <section id="servicos" className="py-16 bg-[#0a0b0d]">
         <div className="max-w-7xl mx-auto px-6">
           <FadeIn className="text-center max-w-2xl mx-auto mb-16">
             <span className="text-[#00e87a] font-bold text-sm tracking-wider uppercase mb-3 block">Nossos Serviços</span>
             <h2 className="text-3xl lg:text-4xl font-bold mb-4">O que podemos <span className="text-[#00e87a]">consertar</span> hoje?</h2>
-            <p className="text-zinc-400 text-lg">Resolvemos 99% dos problemas do seu smartphone. Se não está na lista, chame no WhatsApp!</p>
+            <p className="text-zinc-400 text-lg">Não achou seu problema na lista? Chame no WhatsApp!</p>
           </FadeIn>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: '💥', name: 'Troca de Tela/Vidro', desc: 'Telas quebradas, trincadas ou sem touch. Usamos peças de alta qualidade para devolver a vida.', tag: 'Mais Procurado' },
-              { icon: '🔋', name: 'Troca de Bateria', desc: 'Seu celular descarrega rápido ou desliga sozinho? Baterias novas com 100% de saúde.', tag: 'Em 30 min' },
-              { icon: '💧', name: 'Banho Químico', desc: 'Caiu na água ou pegou umidade? Realizamos a desoxidação completa da placa.', tag: 'Urgência' },
-              { icon: '🔌', name: 'Conectores e Botões', desc: 'Celular não carrega, fone não funciona ou botões falhando? Reparo rápido.', tag: 'Rápido' }
+              { icon: '💥', name: 'Troca de Tela/Vidro', desc: 'Tela quebrada, trincada ou sem touch, com peças de alta qualidade.', tag: 'Mais Procurado' },
+              { icon: '🔋', name: 'Troca de Bateria', desc: 'Bateria nova com 100% de saúde, pronta em 30 min.', tag: 'Em 30 min' },
+              { icon: '💧', name: 'Banho Químico', desc: 'Desoxidação completa da placa após contato com água.', tag: 'Urgência' },
+              { icon: '🔌', name: 'Conectores e Botões', desc: 'Carga, fone e botões: reparo rápido no balcão.', tag: 'Rápido' }
             ].map((srv, i) => (
               <FadeIn key={i} delay={0.1 * i}>
                 <div className="bg-[#121417] border border-white/5 p-8 rounded-3xl hover:border-white/10 transition-colors h-full flex flex-col">
@@ -195,20 +197,20 @@ export default function App() {
       <OrcamentoSection />
 
       {/* WHY US */}
-      <section id="diferenciais" className="py-24 bg-[#121417]">
+      <section id="diferenciais" className="py-16 bg-[#121417]">
         <div className="max-w-7xl mx-auto px-6">
           <FadeIn className="text-center max-w-2xl mx-auto mb-16">
             <span className="text-[#00e87a] font-bold text-sm tracking-wider uppercase mb-3 block">Por que o Bigode?</span>
             <h2 className="text-3xl lg:text-4xl font-bold mb-4">Muito mais que uma assistência.</h2>
-            <p className="text-zinc-400 text-lg">Transparência, agilidade e confiança são nossos pilares. Veja por que somos a escolha #1 da Vila Sílvia.</p>
+            <p className="text-zinc-400 text-lg">Transparência, agilidade e confiança.</p>
           </FadeIn>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
-              { icon: '⏳', title: 'Reparo Jato', desc: 'A maioria dos serviços, como telas e baterias, ficam prontos em menos de 1 hora.' },
-              { icon: '🛡️', title: 'Garantia Real', desc: '90 dias de garantia em todas as peças e serviços. Sua tranquilidade garantida.' },
-              { icon: '💎', title: 'Peças Premium', desc: 'Trabalhamos apenas com as melhores peças do mercado para garantir durabilidade.' },
-              { icon: '🤝', title: 'Orçamento Honesto', desc: 'Análise gratuita e sem compromisso. Você só paga se aprovar o serviço.' }
+              { icon: '⏳', title: 'Reparo Jato', desc: 'Telas e baterias prontas em menos de 1 hora.' },
+              { icon: '🛡️', title: 'Garantia Real', desc: '90 dias de garantia em peças e serviços.' },
+              { icon: '💎', title: 'Peças Premium', desc: 'Só peças de qualidade, para durar.' },
+              { icon: '🤝', title: 'Orçamento Honesto', desc: 'Análise gratuita. Você só paga se aprovar.' }
             ].map((item, i) => (
               <FadeIn key={i} delay={0.1 * i} className="text-center">
                 <div className="text-4xl mb-4">{item.icon}</div>
@@ -218,71 +220,29 @@ export default function App() {
             ))}
           </div>
 
-          <div className="grid lg:grid-cols-3 gap-6">
-            {[
-              { title: 'iPhone 11 - Tela Quebrada', before: '🕸️', after: '✨' },
-              { title: 'Samsung A51 - Bateria Inchada', before: '🥵', after: '🔋' },
-              { title: 'Motorola G8 - Não Carregava', before: '🔌', after: '⚡' }
-            ].map((item, i) => (
-              <FadeIn key={i} delay={0.2 + (0.1 * i)}>
-                <div className="bg-[#1a1d20] border border-white/5 rounded-2xl p-6">
-                  <div className="text-sm font-bold text-zinc-300 mb-6 flex items-center gap-2">
-                    <span>📱</span> {item.title}
-                  </div>
-                  <div className="flex items-center justify-between bg-[#121417] p-4 rounded-xl border border-white/5">
-                    <div className="flex flex-col items-center gap-2">
-                      <span className="text-2xl">{item.before}</span>
-                      <span className="text-xs text-zinc-500 font-bold uppercase tracking-wider">Antes</span>
-                    </div>
-                    <div className="w-px h-12 bg-white/10"></div>
-                    <div className="flex flex-col items-center gap-2">
-                      <span className="text-2xl">{item.after}</span>
-                      <span className="text-xs text-[#00e87a] font-bold uppercase tracking-wider">Depois</span>
-                    </div>
-                  </div>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
         </div>
       </section>
 
       {/* SISTEMA DE ASSISTÊNCIA TÉCNICA - O.S. E PDV */}
       <SystemSection />
 
-      {/* AGENDA */}
-      <section id="agenda" className="py-24 bg-[#0a0b0d]">
+      {/* AGENDA — agendamento direto no WhatsApp */}
+      <section id="agenda" className="py-16 bg-[#0a0b0d]">
         <div className="max-w-4xl mx-auto px-6">
-          <FadeIn className="text-center mb-12">
+          <FadeIn className="text-center">
             <span className="text-[#00e87a] font-bold text-sm tracking-wider uppercase mb-3 block">Agendamento Online</span>
             <h2 className="text-3xl lg:text-4xl font-bold mb-4">Garanta seu horário <span className="text-[#00e87a]">sem filas</span>.</h2>
-            <p className="text-zinc-400 text-lg">Reserve um horário para ser atendido com prioridade. É rápido, fácil e gratuito.</p>
-          </FadeIn>
-
-          <FadeIn delay={0.2}>
-            <div className="bg-[#121417] border border-white/5 rounded-3xl overflow-hidden shadow-2xl">
-              <div className="px-6 py-5 border-b border-white/5 flex items-center gap-4 bg-[#1a1d20]">
-                <div className="w-3 h-3 rounded-full bg-[#00e87a] shadow-[0_0_10px_rgba(0,232,122,0.5)]"></div>
-                <div>
-                  <div className="font-bold text-zinc-100">Agenda Bigode Cell - Vila Sílvia</div>
-                  <div className="text-xs text-zinc-400">Selecione o serviço e o melhor horário para você.</div>
-                </div>
-              </div>
-              <div className="h-[600px] w-full bg-[#1a1d20] relative">
-                {/* Embed for Calendly or other booking system */}
-                <iframe src="https://calendly.com/bigodecell-exemplo/agendamento-tecnico?hide_landing_page_details=1&hide_gdpr_banner=1&background_color=1a1d20&text_color=f0f4f0&primary_color=00e87a" title="Agendamento Bigode Cell" className="w-full h-full border-none"></iframe>
-              </div>
-              <div className="px-6 py-5 bg-[#1a1d20] border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
-                <p className="text-zinc-400">Prefere agendar pelo WhatsApp? <a href="https://wa.me/message/AJHSLCZL5JBWE1" target="_blank" rel="noreferrer" className="text-[#00e87a] font-bold hover:underline">Clique aqui para falar conosco.</a></p>
-                <div className="flex items-center gap-2 text-zinc-500"><ShieldCheck className="w-4 h-4 text-[#00e87a]" /> Seus dados estão seguros.</div>
-              </div>
-            </div>
+            <p className="text-zinc-400 text-lg mb-8">Chame no WhatsApp e reserve seu horário para ser atendido com prioridade. É rápido e gratuito.</p>
+            <a href="https://wa.me/5511954968942" target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-3 px-8 py-4 text-base font-bold bg-[#00e87a] text-black rounded-full hover:bg-[#00e87a]/90 transition-transform hover:scale-105 shadow-[0_0_30px_rgba(0,232,122,0.25)]">
+              Agendar pelo WhatsApp
+            </a>
+            <p className="text-sm text-zinc-500 mt-4 flex items-center justify-center gap-2"><ShieldCheck className="w-4 h-4 text-[#00e87a]" /> Seus dados estão seguros.</p>
           </FadeIn>
         </div>
       </section>
 
       {/* REVIEWS */}
-      <section id="depoimentos" className="py-24 bg-[#121417]">
+      <section id="depoimentos" className="py-16 bg-[#121417]">
         <div className="max-w-7xl mx-auto px-6">
           <FadeIn className="mb-16">
             <span className="text-[#00e87a] font-bold text-sm tracking-wider uppercase mb-3 block">Depoimentos</span>
@@ -320,7 +280,7 @@ export default function App() {
       </section>
 
       {/* PRICING */}
-      <section id="precos" className="py-24 bg-[#0a0b0d]">
+      <section id="precos" className="py-16 bg-[#0a0b0d]">
         <div className="max-w-7xl mx-auto px-6">
           <FadeIn className="text-center max-w-2xl mx-auto mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold mb-4">Investimento <span className="text-[#00e87a]">transparente</span>.</h2>
@@ -370,7 +330,7 @@ export default function App() {
       </section>
 
       {/* FOOTER */}
-      <footer id="contato" className="bg-[#1a1d20] pt-20 pb-8 border-t border-white/5">
+      <footer id="contato" className="bg-[#1a1d20] pt-20 pb-24 md:pb-8 border-t border-white/5">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
             <div>
@@ -402,7 +362,7 @@ export default function App() {
                 </li>
                 <li className="flex items-center gap-3 text-zinc-400">
                   <Phone className="w-5 h-5 text-[#00e87a] shrink-0" />
-                  <a href="https://wa.me/message/AJHSLCZL5JBWE1" target="_blank" rel="noreferrer" className="hover:text-[#00e87a] transition-colors font-medium">
+                  <a href="https://wa.me/5511954968942" target="_blank" rel="noreferrer" className="hover:text-[#00e87a] transition-colors font-medium">
                     Atendimento via WhatsApp
                   </a>
                 </li>
@@ -439,21 +399,24 @@ export default function App() {
         </div>
       </footer>
 
-      {/* FLOATING WHATSAPP BUTTON */}
-      <a
-        href="https://wa.me/message/AJHSLCZL5JBWE1"
-        target="_blank"
-        rel="noreferrer"
-        aria-label="Falar no WhatsApp"
-        className="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-[0_0_25px_rgba(37,211,102,0.5)] hover:scale-110 active:scale-95 transition-all duration-300 flex items-center justify-center group"
-      >
-        <span className="absolute -top-10 right-0 bg-[#121417] text-white text-xs font-bold px-3 py-1.5 rounded-xl border border-white/10 opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none shadow-lg">
-          Falar com Orçamento WhatsApp
-        </span>
-        <svg width="28" height="28" fill="currentColor" viewBox="0 0 24 24">
-          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.66C14.25 3.66 16.31 4.51 17.87 6.07C19.42 7.63 20.28 9.7 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.53L5.08 16.24C4.31 14.94 3.91 13.44 3.91 11.91C3.91 7.37 7.6 3.66 12.05 3.66ZM17.38 15.21C17.3 15.1 17.13 15.04 16.94 14.96C16.73 14.86 15.74 14.36 15.55 14.29C15.38 14.22 15.25 14.19 15.13 14.36C15 14.56 14.65 14.96 14.54 15.08C14.43 15.2 14.31 15.21 14.13 15.13C13.94 15.04 13.33 14.84 12.61 14.2C12.04 13.69 11.66 13.07 11.54 12.86C11.42 12.66 11.53 12.55 11.62 12.46C11.7 12.38 11.81 12.24 11.9 12.14C11.99 12.04 12.02 11.97 12.08 11.84C12.14 11.72 12.11 11.61 12.06 11.51C12 11.41 11.62 10.48 11.47 10.1C11.31 9.71 11.15 9.77 11.04 9.77C10.94 9.77 10.83 9.76 10.71 9.76C10.59 9.76 10.39 9.81 10.23 9.99C10.06 10.17 9.59 10.61 9.59 11.51C9.59 12.41 10.25 13.28 10.34 13.4C10.44 13.52 11.67 15.42 13.55 16.23C14 16.42 14.35 16.54 14.63 16.63C15.06 16.77 15.46 16.75 15.78 16.7C16.13 16.65 16.87 16.25 17.02 15.83C17.18 15.41 17.18 15.04 17.13 14.96L17.38 15.21Z" />
-        </svg>
-      </a>
+      {/* STICKY BOTTOM BAR — mobile */}
+      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-[#0a0b0d]/95 backdrop-blur-md md:hidden">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3">
+          <p className="text-xs font-medium leading-tight text-zinc-300">
+            Orçamento em 30 segundos
+            <br />
+            <span className="font-bold text-[#00e87a]">Garantia de 90 dias</span>
+          </p>
+          <a
+            href="https://wa.me/5511954968942"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex shrink-0 items-center justify-center gap-2 px-5 py-2.5 text-sm font-bold bg-[#00e87a] text-black rounded-full"
+          >
+            WhatsApp
+          </a>
+        </div>
+      </div>
     </div>
   );
 }

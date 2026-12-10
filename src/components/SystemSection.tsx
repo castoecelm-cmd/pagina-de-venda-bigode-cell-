@@ -40,14 +40,14 @@ export default function SystemSection() {
   const [activeTab, setActiveTab] = useState<'os' | 'pdv' | 'estoque' | 'financeiro'>('os');
 
   return (
-    <section id="sistema" className="py-24 bg-[#0a0b0d] relative overflow-hidden border-t border-white/5">
+    <section id="sistema" className="py-16 bg-[#0a0b0d] relative overflow-hidden border-t border-white/5">
       {/* Background Ambient Glow */}
       <div className="absolute top-1/2 right-0 -translate-y-1/2 w-96 h-96 bg-[#00e87a] rounded-full blur-[180px] opacity-10 pointer-events-none"></div>
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         
         {/* Section Header */}
-        <FadeIn className="text-center max-w-3xl mx-auto mb-16">
+        <FadeIn className="text-center max-w-3xl mx-auto mb-10">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#00e87a]/10 border border-[#00e87a]/30 text-[#00e87a] text-xs font-bold uppercase tracking-wider mb-4">
             <Sparkles className="w-3.5 h-3.5" /> Sistema para Gestão de Assistência
           </div>
@@ -55,12 +55,12 @@ export default function SystemSection() {
             Gerencie sua bancada com <span className="text-[#00e87a]">Ordem de Serviço</span> & <span className="text-[#00e87a]">PDV Online e em Rede</span>
           </h2>
           <p className="text-zinc-400 text-lg leading-relaxed">
-            O software ideal para organizar sua loja de celular. Emissão rápida de O.S., controle de estoque de peças, PDV de vendas e relatórios financeiros sem complicação.
+            Emissão rápida de O.S., controle de estoque, PDV de vendas e financeiro — sem complicação.
           </p>
         </FadeIn>
 
         {/* Interactive Feature Demo Mockup */}
-        <FadeIn delay={0.1} className="mb-20">
+        <FadeIn delay={0.1} className="mb-12">
           <div className="bg-[#121417] border border-white/10 rounded-3xl p-4 md:p-8 shadow-2xl">
             {/* Demo Navigation Tabs */}
             <div className="flex flex-wrap items-center justify-center gap-2 md:gap-4 mb-8 border-b border-white/5 pb-4">
@@ -405,7 +405,7 @@ export default function SystemSection() {
                 </div>
 
                 <a
-                  href="https://wa.me/message/AJHSLCZL5JBWE1"
+                  href="https://pay.hotmart.com/T108894347D"
                   target="_blank"
                   rel="noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 py-4 px-6 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-base transition-all hover:scale-[1.02] active:scale-[0.98]"
@@ -488,7 +488,7 @@ export default function SystemSection() {
                 </div>
 
                 <a
-                  href="https://wa.me/message/AJHSLCZL5JBWE1"
+                  href="https://wa.me/5511954968942"
                   target="_blank"
                   rel="noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 py-4 px-6 rounded-2xl bg-[#00e87a] hover:bg-[#00e87a]/90 text-black font-extrabold text-base transition-all hover:scale-[1.02] active:scale-[0.98] shadow-[0_0_20px_rgba(0,232,122,0.3)]"
