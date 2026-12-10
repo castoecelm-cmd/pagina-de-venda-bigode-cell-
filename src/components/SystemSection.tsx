@@ -52,7 +52,7 @@ export default function SystemSection() {
             <Sparkles className="w-3.5 h-3.5" /> Sistema para Gestão de Assistência
           </div>
           <h2 className="text-3xl lg:text-5xl font-bold tracking-tight mb-4">
-            Gerencie sua bancada com <span className="text-[#00e87a]">Ordem de Serviço</span> & <span className="text-[#00e87a]">PDV Online</span>
+            Gerencie sua bancada com <span className="text-[#00e87a]">Ordem de Serviço</span> & <span className="text-[#00e87a]">PDV 100% Offline</span>
           </h2>
           <p className="text-zinc-400 text-lg leading-relaxed">
             O software ideal para organizar sua loja de celular. Emissão rápida de O.S., controle de estoque de peças, PDV de vendas e relatórios financeiros sem complicação.
@@ -82,7 +82,7 @@ export default function SystemSection() {
                     : 'bg-white/5 text-zinc-400 hover:text-white hover:bg-white/10'
                 }`}
               >
-                <ShoppingCart className="w-4 h-4" /> PDV Online (Vendas)
+                <ShoppingCart className="w-4 h-4" /> PDV 100% Offline (Vendas)
               </button>
               <button
                 onClick={() => setActiveTab('estoque')}
@@ -171,7 +171,7 @@ export default function SystemSection() {
                   <div className="flex items-center justify-between border-b border-white/5 pb-4">
                     <div>
                       <span className="text-xs font-bold text-[#00e87a] uppercase tracking-wider">Módulo de Balcão & Vendas</span>
-                      <h3 className="text-xl font-bold text-white">Frente de Caixa (PDV Online)</h3>
+                      <h3 className="text-xl font-bold text-white">Frente de Caixa (PDV 100% Offline)</h3>
                     </div>
                     <span className="px-3 py-1 bg-[#00e87a]/10 text-[#00e87a] border border-[#00e87a]/20 text-xs font-bold rounded-full">
                       Caixa Aberto
@@ -396,10 +396,10 @@ export default function SystemSection() {
                       <span>Acesso via Computador, Tablet ou Celular</span>
                     </div>
                     <div className="flex items-center gap-3">
-                      <div className="w-5 h-5 rounded-full bg-[#00e87a]/10 text-[#00e87a] flex items-center justify-center shrink-0">
+                      <div className="w-5 h-5 rounded-full bg-white/5 text-zinc-500 flex items-center justify-center shrink-0">
                         <Check className="w-3.5 h-3.5" />
                       </div>
-                      <span>Suporte via WhatsApp</span>
+                      <span className="text-zinc-500">Suporte via WhatsApp: não incluso (só no Pro)</span>
                     </div>
                   </div>
                 </div>
@@ -452,7 +452,7 @@ export default function SystemSection() {
                       <div className="w-5 h-5 rounded-full bg-[#00e87a] text-black flex items-center justify-center shrink-0 font-bold">
                         <Check className="w-3.5 h-3.5 stroke-[3]" />
                       </div>
-                      <span><strong>PDV Online Completo (Frente de Caixa Balcão)</strong></span>
+                      <span><strong>PDV 100% Offline Completo (Frente de Caixa Balcão)</strong></span>
                     </div>
                     <div className="flex items-center gap-3">
                       <div className="w-5 h-5 rounded-full bg-[#00e87a] text-black flex items-center justify-center shrink-0 font-bold">
@@ -506,8 +506,8 @@ export default function SystemSection() {
           <div className="bg-[#121417] border border-white/10 rounded-2xl p-6 text-center max-w-2xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-4">
             <ShieldCheck className="w-8 h-8 text-[#00e87a] shrink-0" />
             <div className="text-left">
-              <div className="font-bold text-white text-sm">Teste Grátis por 7 Dias sem compromisso</div>
-              <div className="text-xs text-zinc-400">Instalação imediata, dados seguros em nuvem e suporte técnico humanizado.</div>
+              <div className="font-bold text-white text-sm">Acesso vitalício, sem mensalidade</div>
+              <div className="text-xs text-zinc-400">Sistema 100% offline, dados no seu computador e suporte humanizado no plano Pro.</div>
             </div>
           </div>
         </FadeIn>
