@@ -52,7 +52,7 @@ export default function SystemSection() {
             <Sparkles className="w-3.5 h-3.5" /> Sistema para Gestão de Assistência
           </div>
           <h2 className="text-3xl lg:text-5xl font-bold tracking-tight mb-4">
-            Gerencie sua bancada com <span className="text-[#00e87a]">Ordem de Serviço</span> & <span className="text-[#00e87a]">PDV 100% Offline</span>
+            Gerencie sua bancada com <span className="text-[#00e87a]">Ordem de Serviço</span> & <span className="text-[#00e87a]">PDV Online e em Rede</span>
           </h2>
           <p className="text-zinc-400 text-lg leading-relaxed">
             O software ideal para organizar sua loja de celular. Emissão rápida de O.S., controle de estoque de peças, PDV de vendas e relatórios financeiros sem complicação.
@@ -82,7 +82,7 @@ export default function SystemSection() {
                     : 'bg-white/5 text-zinc-400 hover:text-white hover:bg-white/10'
                 }`}
               >
-                <ShoppingCart className="w-4 h-4" /> PDV 100% Offline (Vendas)
+                <ShoppingCart className="w-4 h-4" /> PDV Online e em Rede (Vendas)
               </button>
               <button
                 onClick={() => setActiveTab('estoque')}
@@ -171,7 +171,7 @@ export default function SystemSection() {
                   <div className="flex items-center justify-between border-b border-white/5 pb-4">
                     <div>
                       <span className="text-xs font-bold text-[#00e87a] uppercase tracking-wider">Módulo de Balcão & Vendas</span>
-                      <h3 className="text-xl font-bold text-white">Frente de Caixa (PDV 100% Offline)</h3>
+                      <h3 className="text-xl font-bold text-white">Frente de Caixa (PDV Online e em Rede)</h3>
                     </div>
                     <span className="px-3 py-1 bg-[#00e87a]/10 text-[#00e87a] border border-[#00e87a]/20 text-xs font-bold rounded-full">
                       Caixa Aberto
@@ -452,7 +452,7 @@ export default function SystemSection() {
                       <div className="w-5 h-5 rounded-full bg-[#00e87a] text-black flex items-center justify-center shrink-0 font-bold">
                         <Check className="w-3.5 h-3.5 stroke-[3]" />
                       </div>
-                      <span><strong>PDV 100% Offline Completo (Frente de Caixa Balcão)</strong></span>
+                      <span><strong>PDV Online e em Rede Completo (Frente de Caixa Balcão)</strong></span>
                     </div>
                     <div className="flex items-center gap-3">
                       <div className="w-5 h-5 rounded-full bg-[#00e87a] text-black flex items-center justify-center shrink-0 font-bold">
@@ -507,7 +507,7 @@ export default function SystemSection() {
             <ShieldCheck className="w-8 h-8 text-[#00e87a] shrink-0" />
             <div className="text-left">
               <div className="font-bold text-white text-sm">Acesso vitalício, sem mensalidade</div>
-              <div className="text-xs text-zinc-400">Sistema 100% offline, dados no seu computador e suporte humanizado no plano Pro.</div>
+              <div className="text-xs text-zinc-400">Funciona online e em rede para acompanhar todas as suas lojas, com suporte humanizado no plano Pro.</div>
             </div>
           </div>
         </FadeIn>

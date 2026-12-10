@@ -387,7 +387,7 @@ export default function App() {
               <ul className="space-y-3 text-sm">
                 <li><a href="#servicos" className="text-zinc-400 hover:text-[#00e87a] transition-colors">Serviços</a></li>
                 <li><a href="#diferenciais" className="text-zinc-400 hover:text-[#00e87a] transition-colors">Diferenciais</a></li>
-                <li><a href="#sistema" className="text-[#00e87a] font-bold hover:underline transition-colors">Sistema O.S. & PDV 100% Offline</a></li>
+                <li><a href="#sistema" className="text-[#00e87a] font-bold hover:underline transition-colors">Sistema O.S. & PDV Online e em Rede</a></li>
                 <li><a href="#agenda" className="text-zinc-400 hover:text-[#00e87a] transition-colors">Agendar Horário</a></li>
                 <li><a href="#depoimentos" className="text-zinc-400 hover:text-[#00e87a] transition-colors">Avaliações</a></li>
               </ul>
