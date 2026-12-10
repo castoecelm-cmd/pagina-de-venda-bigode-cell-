@@ -337,7 +337,7 @@ export default function SystemSection() {
               Escolha a opção ideal para a sua assistência
             </h3>
             <p className="text-zinc-400 text-base">
-              <strong className="text-[#00e87a]">Sem mensalidades</strong> ou cobranças recorrentes. Pagamento único para acesso vitalício!
+              <strong className="text-[#00e87a]">Pagamento único de R$ 239,00</strong> para acesso vitalício. Suporte Pro com IA opcional por R$ 70,00/mês.
             </p>
           </FadeIn>
 
@@ -350,7 +350,7 @@ export default function SystemSection() {
                   <div className="inline-block px-3 py-1 bg-white/5 text-zinc-300 text-xs font-bold rounded-full mb-4 border border-white/10">
                     IDEAL PARA INICIANTES & AUTÔNOMOS
                   </div>
-                  <h4 className="text-2xl font-bold text-white mb-2">Plano Básico</h4>
+                  <h4 className="text-2xl font-bold text-white mb-2">Vitalício</h4>
                   <p className="text-zinc-400 text-sm mb-6">
                     Tudo o que você precisa para organizar suas ordens de serviço e atender seus clientes com profissionalismo.
                   </p>
@@ -358,10 +358,10 @@ export default function SystemSection() {
                   <div className="mb-8">
                     <div className="flex items-baseline gap-1">
                       <span className="text-sm font-semibold text-zinc-400">R$</span>
-                      <span className="text-5xl font-black text-white">27,99</span>
+                      <span className="text-5xl font-black text-white">239,00</span>
                       <span className="text-xs font-bold text-[#00e87a] bg-[#00e87a]/10 px-2 py-1 rounded border border-[#00e87a]/20 ml-2">PAGAMENTO ÚNICO</span>
                     </div>
-                    <div className="text-xs text-zinc-400 mt-2 font-medium">Sem mensalidade • Licença Vitalícia</div>
+                    <div className="text-xs text-zinc-400 mt-2 font-medium">Pagamento único • Sem mensalidade • Licença Vitalícia</div>
                   </div>
 
                   <div className="space-y-3 mb-8 border-t border-white/5 pt-6 text-sm text-zinc-300">
@@ -410,7 +410,7 @@ export default function SystemSection() {
                   rel="noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 py-4 px-6 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-base transition-all hover:scale-[1.02] active:scale-[0.98]"
                 >
-                  Adquirir Plano Básico (R$ 27,99) <ArrowRight className="w-4 h-4" />
+                  Adquirir Vitalício (R$ 239,00) <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
             </FadeIn>
@@ -419,14 +419,14 @@ export default function SystemSection() {
             <FadeIn delay={0.2}>
               <div className="bg-[#1a1d20] border-2 border-[#00e87a] rounded-3xl p-8 flex flex-col justify-between h-full relative shadow-[0_0_40px_rgba(0,232,122,0.15)]">
                 <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#00e87a] text-black text-xs font-black px-4 py-1 rounded-full uppercase tracking-wider flex items-center gap-1">
-                  <Zap className="w-3.5 h-3.5 fill-current" /> PROGRAMA COMPLETO
+                  <Zap className="w-3.5 h-3.5 fill-current" /> PRO COM IA E SUPORTE
                 </div>
 
                 <div>
                   <div className="inline-block px-3 py-1 bg-[#00e87a]/10 text-[#00e87a] text-xs font-bold rounded-full mb-4 border border-[#00e87a]/20">
                     O.S. + PDV BALCÃO + ESTOQUE + CAIXA
                   </div>
-                  <h4 className="text-2xl font-bold text-white mb-2">Programa Completo</h4>
+                  <h4 className="text-2xl font-bold text-white mb-2">Pro com IA e Suporte</h4>
                   <p className="text-zinc-400 text-sm mb-6">
                     A solução completa e definitiva para gerenciar sua assistência técnica e controlar as vendas no balcão.
                   </p>
@@ -434,10 +434,11 @@ export default function SystemSection() {
                   <div className="mb-8">
                     <div className="flex items-baseline gap-1">
                       <span className="text-sm font-semibold text-zinc-400">R$</span>
-                      <span className="text-5xl font-black text-[#00e87a]">149,00</span>
+                      <span className="text-5xl font-black text-[#00e87a]">239,00</span>
+                      <span className="text-sm font-bold text-[#00e87a] ml-1">+ R$ 70,00/mês</span>
                       <span className="text-xs font-bold text-black bg-[#00e87a] px-2.5 py-1 rounded ml-2">PAGAMENTO ÚNICO</span>
                     </div>
-                    <div className="text-xs text-[#00e87a] font-semibold mt-2">Sem mensalidade • Acesso Vitalício com Suporte</div>
+                    <div className="text-xs text-[#00e87a] font-semibold mt-2">Pagamento único + R$ 70,00/mês de suporte • Acesso vitalício</div>
                   </div>
 
                   <div className="space-y-3 mb-8 border-t border-white/10 pt-6 text-sm text-zinc-200">
@@ -445,7 +446,7 @@ export default function SystemSection() {
                       <div className="w-5 h-5 rounded-full bg-[#00e87a] text-black flex items-center justify-center shrink-0 font-bold">
                         <Check className="w-3.5 h-3.5 stroke-[3]" />
                       </div>
-                      <span><strong>Tudo do Plano Básico +</strong></span>
+                      <span><strong>Tudo do Vitalício +</strong></span>
                     </div>
                     <div className="flex items-center gap-3">
                       <div className="w-5 h-5 rounded-full bg-[#00e87a] text-black flex items-center justify-center shrink-0 font-bold">
@@ -492,7 +493,7 @@ export default function SystemSection() {
                   rel="noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 py-4 px-6 rounded-2xl bg-[#00e87a] hover:bg-[#00e87a]/90 text-black font-extrabold text-base transition-all hover:scale-[1.02] active:scale-[0.98] shadow-[0_0_20px_rgba(0,232,122,0.3)]"
                 >
-                  Adquirir Programa Completo (R$ 149,00) <ArrowRight className="w-4 h-4" />
+                  Adquirir Pro com IA e Suporte (R$ 239,00 + R$ 70,00/mês) <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
             </FadeIn>
