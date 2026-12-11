@@ -331,18 +331,96 @@ export default function SystemSection() {
         </FadeIn>
 
         {/* PRICING PLANS */}
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <FadeIn className="text-center mb-12">
             <h3 className="text-2xl lg:text-3xl font-bold mb-3">
               Escolha a opção ideal para a sua assistência
             </h3>
             <p className="text-zinc-400 text-base">
-              <strong className="text-[#00e87a]">Pagamento único de R$ 239,00</strong> para acesso vitalício. Suporte Pro com IA opcional por R$ 70,00/mês.
+              <strong className="text-[#00e87a]">A partir de R$ 97,00 no Lite</strong>, pagamento único e acesso vitalício. Completo por R$ 239,00. Suporte Pro com IA opcional por R$ 70,00/mês.
             </p>
           </FadeIn>
 
-          <div className="grid md:grid-cols-2 gap-8 items-stretch">
+          <div className="grid lg:grid-cols-3 gap-8 items-stretch">
             
+            {/* PLANO LITE */}
+            <FadeIn delay={0.05}>
+              <div className="bg-[#121417] border border-white/10 rounded-3xl p-8 flex flex-col justify-between h-full hover:border-white/20 transition-colors">
+                <div>
+                  <div className="inline-block px-3 py-1 bg-white/5 text-zinc-300 text-xs font-bold rounded-full mb-4 border border-white/10">
+                    PARA COMEÇAR
+                  </div>
+                  <h4 className="text-2xl font-bold text-white mb-2">MultiOS Lite</h4>
+                  <p className="text-zinc-400 text-sm mb-6">
+                    O essencial da bancada: ordem de serviço organizada, aprovação pelo WhatsApp e cupom impresso.
+                  </p>
+
+                  <div className="mb-8">
+                    <div className="flex items-baseline gap-1">
+                      <span className="text-sm font-semibold text-zinc-400">R$</span>
+                      <span className="text-5xl font-black text-white">97,00</span>
+                      <span className="text-xs font-bold text-[#00e87a] bg-[#00e87a]/10 px-2 py-1 rounded border border-[#00e87a]/20 ml-2">PAGAMENTO ÚNICO</span>
+                    </div>
+                    <div className="text-xs text-zinc-400 mt-2 font-medium">Pagamento único • Sem mensalidade • Acesso vitalício</div>
+                  </div>
+
+                  <div className="space-y-3 mb-8 border-t border-white/5 pt-6 text-sm text-zinc-300">
+                    <div className="flex items-center gap-3">
+                      <div className="w-5 h-5 rounded-full bg-[#00e87a]/10 text-[#00e87a] flex items-center justify-center shrink-0">
+                        <Check className="w-3.5 h-3.5" />
+                      </div>
+                      <span><strong>Ordens de Serviço (O.S.) + Checklist</strong></span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-5 h-5 rounded-full bg-[#00e87a]/10 text-[#00e87a] flex items-center justify-center shrink-0">
+                        <Check className="w-3.5 h-3.5" />
+                      </div>
+                      <span>Aprovação do orçamento pelo WhatsApp</span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-5 h-5 rounded-full bg-[#00e87a]/10 text-[#00e87a] flex items-center justify-center shrink-0">
+                        <Check className="w-3.5 h-3.5" />
+                      </div>
+                      <span>Cupom impresso da O.S.</span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-5 h-5 rounded-full bg-[#00e87a]/10 text-[#00e87a] flex items-center justify-center shrink-0">
+                        <Check className="w-3.5 h-3.5" />
+                      </div>
+                      <span>Cadastro de Clientes e Aparelhos</span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-5 h-5 rounded-full bg-white/5 text-zinc-500 flex items-center justify-center shrink-0">
+                        <Check className="w-3.5 h-3.5" />
+                      </div>
+                      <span className="text-zinc-500">PDV, estoque, fornecedores e dashboard: não incluso</span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-5 h-5 rounded-full bg-white/5 text-zinc-500 flex items-center justify-center shrink-0">
+                        <Check className="w-3.5 h-3.5" />
+                      </div>
+                      <span className="text-zinc-500">AutoExecute: não incluso</span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-5 h-5 rounded-full bg-[#00e87a]/10 text-[#00e87a] flex items-center justify-center shrink-0">
+                        <Check className="w-3.5 h-3.5" />
+                      </div>
+                      <span>Upgrade para o Completo: só a diferença de R$ 142,00</span>
+                    </div>
+                  </div>
+                </div>
+
+                <a
+                  href="https://wa.me/5511954968942?text=Ol%C3%A1%20Castor%21%20Quero%20o%20MultiOS%20Lite%20%28R%24%2097%2C00%20pagamento%20%C3%BAnico%2C%20sem%20mensalidade%29."
+                  target="_blank"
+                  rel="noreferrer"
+                  className="w-full inline-flex items-center justify-center gap-2 py-4 px-6 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-base transition-all hover:scale-[1.02] active:scale-[0.98]"
+                >
+                  Quero o MultiOS Lite (R$ 97,00) <ArrowRight className="w-4 h-4" />
+                </a>
+              </div>
+            </FadeIn>
+
             {/* PLANO BÁSICO */}
             <FadeIn delay={0.1}>
               <div className="bg-[#121417] border border-white/10 rounded-3xl p-8 flex flex-col justify-between h-full hover:border-white/20 transition-colors">
@@ -388,6 +466,12 @@ export default function SystemSection() {
                         <Check className="w-3.5 h-3.5" />
                       </div>
                       <span>Histórico de Manutenções por Cliente</span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-5 h-5 rounded-full bg-[#00e87a]/10 text-[#00e87a] flex items-center justify-center shrink-0">
+                        <Check className="w-3.5 h-3.5" />
+                      </div>
+                      <span>PDV, estoque, fornecedores, dashboard e AutoExecute inclusos</span>
                     </div>
                     <div className="flex items-center gap-3">
                       <div className="w-5 h-5 rounded-full bg-[#00e87a]/10 text-[#00e87a] flex items-center justify-center shrink-0">
