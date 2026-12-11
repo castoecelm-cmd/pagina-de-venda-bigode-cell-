@@ -59,7 +59,7 @@ export default function App() {
       </nav>
 
       {/* HERO */}
-      <header className="pt-32 pb-16 lg:pt-40 lg:pb-24 relative overflow-hidden">
+      <header className="pt-28 pb-14 lg:pt-40 lg:pb-24 relative overflow-hidden">
         {/* Background glow */}
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-[400px] bg-[#00e87a] rounded-full blur-[150px] opacity-10 pointer-events-none"></div>
         
@@ -79,7 +79,7 @@ export default function App() {
                 <em className="text-zinc-400 not-italic">de novo, hoje.</em>
               </h1>
               <p className="text-base sm:text-lg text-zinc-300 max-w-lg leading-relaxed">
-                Troca de tela, bateria e reparos em até 1 hora, em Vila Sílvia. Orçamento em 30 segundos e garantia de 90 dias.
+                Assistência técnica na Vila Sílvia, Zona Leste de SP: troca de tela, bateria e reparos em até 1 hora. Orçamento em 30 segundos e garantia de 90 dias.
               </p>
               
               <div className="flex flex-col sm:flex-row items-center gap-4 mt-2 w-full sm:w-auto">
