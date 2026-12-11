@@ -6,17 +6,31 @@ import OrcamentoSection from './components/OrcamentoSection';
 
 const FadeIn = ({ children, delay = 0, className = "" }: { children: React.ReactNode, delay?: number, className?: string, key?: React.Key }) => (
   <motion.div
-    initial={{ opacity: 0, y: 20 }}
+    initial={{ opacity: 0, y: 12 }}
     whileInView={{ opacity: 1, y: 0 }}
-    viewport={{ once: true, margin: "-10%" }}
-    transition={{ duration: 0.6, delay }}
+    viewport={{ once: true, margin: "0px" }}
+    transition={{ duration: 0.45, delay }}
     className={className}
   >
     {children}
   </motion.div>
 );
 
+function lojaAbertaAgora() {
+  const agora = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Sao_Paulo' }));
+  const dia = agora.getDay(); // 0 dom, 6 sáb
+  const hora = agora.getHours() + agora.getMinutes() / 60;
+  if (dia >= 1 && dia <= 5) return hora >= 9 && hora < 19;
+  if (dia === 6) return hora >= 9 && hora < 16;
+  return false;
+}
+
 export default function App() {
+  const [aberta, setAberta] = React.useState(lojaAbertaAgora);
+  React.useEffect(() => {
+    const t = setInterval(() => setAberta(lojaAbertaAgora()), 60000);
+    return () => clearInterval(t);
+  }, []);
   return (
     <div className="min-h-screen bg-[#0a0b0d] text-zinc-100 font-sans antialiased selection:bg-[#00e87a] selection:text-black overflow-x-hidden">
       {/* NAV */}
@@ -54,22 +68,22 @@ export default function App() {
             <div className="flex flex-col items-start gap-6">
               <div className="flex flex-wrap items-center gap-4">
                 <div className="inline-flex items-center px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-sm font-medium text-zinc-300">
-                  <span className="pulse-dot"></span> Aberta Agora
+                  {aberta ? <><span className="pulse-dot"></span> Aberta Agora</> : <>Fechada agora · Seg a Sex 09h-19h · Sáb 09h-16h</>}
                 </div>
                 <div className="text-sm font-medium text-zinc-400 flex items-center gap-1">
                   <span className="text-[#00e87a]">★★★★★</span> (4.9/5.0)
                 </div>
               </div>
-              <h1 className="text-5xl lg:text-7xl font-bold tracking-tight leading-[1.1]">
+              <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold tracking-tight leading-[1.1]">
                 Seu celular novo <br />
                 <em className="text-zinc-400 not-italic">de novo, hoje.</em>
               </h1>
-              <p className="text-lg text-zinc-400 max-w-lg leading-relaxed">
+              <p className="text-base sm:text-lg text-zinc-300 max-w-lg leading-relaxed">
                 Troca de tela, bateria e reparos em até 1 hora, em Vila Sílvia. Orçamento em 30 segundos e garantia de 90 dias.
               </p>
               
               <div className="flex flex-col sm:flex-row items-center gap-4 mt-2 w-full sm:w-auto">
-                <a href="https://wa.me/5511954968942" target="_blank" rel="noreferrer" className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 text-base font-bold bg-[#00e87a] text-black rounded-full hover:bg-[#00e87a]/90 transition-transform hover:scale-105 shadow-[0_0_30px_rgba(0,232,122,0.25)]">
+                <a href="https://wa.me/5511954968942?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20conserto.%20Pode%20me%20ajudar%3F" target="_blank" rel="noreferrer" className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 text-base font-bold bg-[#00e87a] text-black rounded-full hover:bg-[#00e87a]/90 transition-transform hover:scale-105 shadow-[0_0_30px_rgba(0,232,122,0.25)]">
                   <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.66C14.25 3.66 16.31 4.51 17.87 6.07C19.42 7.63 20.28 9.7 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.53L5.08 16.24C4.31 14.94 3.91 13.44 3.91 11.91C3.91 7.37 7.6 3.66 12.05 3.66ZM17.38 15.21C17.3 15.1 17.13 15.04 16.94 14.96C16.73 14.86 15.74 14.36 15.55 14.29C15.38 14.22 15.25 14.19 15.13 14.36C15 14.56 14.65 14.96 14.54 15.08C14.43 15.2 14.31 15.21 14.13 15.13C13.94 15.04 13.33 14.84 12.61 14.2C12.04 13.69 11.66 13.07 11.54 12.86C11.42 12.66 11.53 12.55 11.62 12.46C11.7 12.38 11.81 12.24 11.9 12.14C11.99 12.04 12.02 11.97 12.08 11.84C12.14 11.72 12.11 11.61 12.06 11.51C12 11.41 11.62 10.48 11.47 10.1C11.31 9.71 11.15 9.77 11.04 9.77C10.94 9.77 10.83 9.76 10.71 9.76C10.59 9.76 10.39 9.81 10.23 9.99C10.06 10.17 9.59 10.61 9.59 11.51C9.59 12.41 10.25 13.28 10.34 13.4C10.44 13.52 11.67 15.42 13.55 16.23C14 16.42 14.35 16.54 14.63 16.63C15.06 16.77 15.46 16.75 15.78 16.7C16.13 16.65 16.87 16.25 17.02 15.83C17.18 15.41 17.18 15.04 17.13 14.96L17.38 15.21Z"/></svg>
                   Orçamento Rápido via WhatsApp
                 </a>
@@ -100,13 +114,13 @@ export default function App() {
               {/* Phone */}
               <div className="relative w-full h-full rounded-[48px] border-[10px] border-[#1a1d20] bg-black overflow-hidden shadow-2xl flex flex-col z-10">
                 <div className="flex-1 bg-[#121417] relative">
-                  <div className="flex items-center justify-between px-6 pt-5 text-[11px] text-zinc-400 font-medium">
+                  <div className="flex items-center justify-between px-6 pt-12 text-[11px] text-zinc-400 font-medium">
                     <span>10:00</span>
                     <span>Bigode Cell 5G</span>
                   </div>
                   <div className="absolute top-0 left-1/2 -translate-x-1/2 w-36 h-7 bg-[#1a1d20] rounded-b-3xl"></div>
                   
-                  <div className="mt-20 px-5 space-y-4">
+                  <div className="mt-8 px-5 space-y-4">
                     <div className="bg-[#1a1d20] p-4 rounded-2xl flex items-center gap-4 border border-white/5">
                       <span className="text-2xl">🛠️</span>
                       <div className="flex-1">
@@ -136,14 +150,14 @@ export default function App() {
               </div>
 
               {/* Floating Chips */}
-              <motion.div animate={{ y: [0, -10, 0] }} transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }} className="absolute top-1/4 -right-16 z-20 bg-[#1a1d20] border border-[#00e87a]/30 text-[#00e87a] text-sm font-bold px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2">
+              <motion.div animate={{ y: [0, -10, 0] }} transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }} className="absolute top-16 -right-24 z-20 whitespace-nowrap bg-[#1a1d20] border border-[#00e87a]/30 text-[#00e87a] text-sm font-bold px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2">
                 ✅ Garantia 90 dias
               </motion.div>
-              <motion.div animate={{ y: [0, 10, 0] }} transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }} className="absolute bottom-1/3 -left-12 z-20 bg-[#1a1d20] border border-white/10 text-white text-sm font-bold px-4 py-2.5 rounded-full shadow-lg">
+              <motion.div animate={{ y: [0, 10, 0] }} transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }} className="absolute bottom-1/3 -left-24 z-20 whitespace-nowrap bg-[#1a1d20] border border-white/10 text-white text-sm font-bold px-4 py-2.5 rounded-full shadow-lg">
                 🚀 Reparo Rápido
               </motion.div>
-              <motion.div animate={{ y: [0, -8, 0] }} transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }} className="absolute bottom-24 -right-8 z-20 bg-[#1a1d20] border border-white/10 text-white text-sm font-bold px-4 py-2.5 rounded-full shadow-lg">
-                💎 Peças Premium
+              <motion.div animate={{ y: [0, -8, 0] }} transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }} className="absolute bottom-24 -right-20 z-20 whitespace-nowrap bg-[#1a1d20] border border-white/10 text-white text-sm font-bold px-4 py-2.5 rounded-full shadow-lg">
+                💎 Peças de qualidade
               </motion.div>
             </div>
           </FadeIn>
@@ -154,7 +168,7 @@ export default function App() {
       <div className="border-y border-white/5 bg-[#121417]">
         <div className="max-w-7xl mx-auto px-6 py-5 flex flex-wrap items-center justify-center gap-x-12 gap-y-4 text-sm font-medium text-zinc-300">
           <div className="flex items-center gap-2"><MapPin className="w-4 h-4 text-[#00e87a]" /> Vila Sílvia, SP</div>
-          <div className="flex items-center gap-2"><Clock className="w-4 h-4 text-[#00e87a]" /> Seg a Sáb: 09h às 19h</div>
+          <div className="flex items-center gap-2"><Clock className="w-4 h-4 text-[#00e87a]" /> Seg a Sex: 09h às 19h · Sáb: 09h às 16h</div>
           <div className="flex items-center gap-2"><ShieldCheck className="w-4 h-4 text-[#00e87a]" /> 3 Meses de Garantia</div>
           <div className="flex items-center gap-2"><CreditCard className="w-4 h-4 text-[#00e87a]" /> Até 12x no Cartão</div>
         </div>
@@ -368,7 +382,7 @@ export default function App() {
                 </li>
                 <li className="flex items-center gap-3 text-zinc-400">
                   <Mail className="w-5 h-5 text-[#00e87a] shrink-0" />
-                  <span>contato@bigodecell.com.br</span>
+                  <a href="mailto:contato@bigodecell.com.br" className="hover:text-[#00e87a] transition-colors">contato@bigodecell.com.br</a>
                 </li>
               </ul>
             </div>
@@ -408,7 +422,7 @@ export default function App() {
             <span className="font-bold text-[#00e87a]">Garantia de 90 dias</span>
           </p>
           <a
-            href="https://wa.me/5511954968942"
+            href="https://wa.me/5511954968942?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20conserto.%20Pode%20me%20ajudar%3F"
             target="_blank"
             rel="noreferrer"
             className="inline-flex shrink-0 items-center justify-center gap-2 px-5 py-2.5 text-sm font-bold bg-[#00e87a] text-black rounded-full"

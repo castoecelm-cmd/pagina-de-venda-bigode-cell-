@@ -356,10 +356,10 @@ export default function SystemSection() {
                   </p>
 
                   <div className="mb-8">
-                    <div className="flex items-baseline gap-1">
+                    <div className="flex flex-wrap items-baseline gap-x-1 gap-y-2">
                       <span className="text-sm font-semibold text-zinc-400">R$</span>
                       <span className="text-5xl font-black text-white">97,00</span>
-                      <span className="text-xs font-bold text-[#00e87a] bg-[#00e87a]/10 px-2 py-1 rounded border border-[#00e87a]/20 ml-2">PAGAMENTO ÚNICO</span>
+                      <span className="text-xs font-bold text-[#00e87a] bg-[#00e87a]/10 px-2 py-1 rounded border border-[#00e87a]/20 ml-2 whitespace-nowrap">PAGAMENTO ÚNICO</span>
                     </div>
                     <div className="text-xs text-zinc-400 mt-2 font-medium">Pagamento único • Sem mensalidade • Acesso vitalício</div>
                   </div>
@@ -411,12 +411,12 @@ export default function SystemSection() {
                 </div>
 
                 <a
-                  href="https://wa.me/5511954968942?text=Ol%C3%A1%20Castor%21%20Quero%20o%20MultiOS%20Lite%20%28R%24%2097%2C00%20pagamento%20%C3%BAnico%2C%20sem%20mensalidade%29."
+                  href="https://pay.hotmart.com/E108912522D"
                   target="_blank"
                   rel="noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 py-4 px-6 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-base transition-all hover:scale-[1.02] active:scale-[0.98]"
                 >
-                  Quero o MultiOS Lite (R$ 97,00) <ArrowRight className="w-4 h-4" />
+                  Comprar o MultiOS Lite (R$ 97,00) <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
             </FadeIn>
@@ -428,16 +428,16 @@ export default function SystemSection() {
                   <div className="inline-block px-3 py-1 bg-white/5 text-zinc-300 text-xs font-bold rounded-full mb-4 border border-white/10">
                     IDEAL PARA INICIANTES & AUTÔNOMOS
                   </div>
-                  <h4 className="text-2xl font-bold text-white mb-2">Vitalício</h4>
+                  <h4 className="text-2xl font-bold text-white mb-2">Completo Vitalício</h4>
                   <p className="text-zinc-400 text-sm mb-6">
                     Tudo o que você precisa para organizar suas ordens de serviço e atender seus clientes com profissionalismo.
                   </p>
 
                   <div className="mb-8">
-                    <div className="flex items-baseline gap-1">
+                    <div className="flex flex-wrap items-baseline gap-x-1 gap-y-2">
                       <span className="text-sm font-semibold text-zinc-400">R$</span>
                       <span className="text-5xl font-black text-white">239,00</span>
-                      <span className="text-xs font-bold text-[#00e87a] bg-[#00e87a]/10 px-2 py-1 rounded border border-[#00e87a]/20 ml-2">PAGAMENTO ÚNICO</span>
+                      <span className="text-xs font-bold text-[#00e87a] bg-[#00e87a]/10 px-2 py-1 rounded border border-[#00e87a]/20 ml-2 whitespace-nowrap">PAGAMENTO ÚNICO</span>
                     </div>
                     <div className="text-xs text-zinc-400 mt-2 font-medium">Pagamento único • Sem mensalidade • Licença Vitalícia</div>
                   </div>
@@ -494,7 +494,7 @@ export default function SystemSection() {
                   rel="noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 py-4 px-6 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-base transition-all hover:scale-[1.02] active:scale-[0.98]"
                 >
-                  Adquirir Vitalício (R$ 239,00) <ArrowRight className="w-4 h-4" />
+                  Comprar o Completo (R$ 239,00) <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
             </FadeIn>
@@ -516,11 +516,11 @@ export default function SystemSection() {
                   </p>
 
                   <div className="mb-8">
-                    <div className="flex items-baseline gap-1">
+                    <div className="flex flex-wrap items-baseline gap-x-1 gap-y-2">
                       <span className="text-sm font-semibold text-zinc-400">R$</span>
                       <span className="text-5xl font-black text-[#00e87a]">239,00</span>
                       <span className="text-sm font-bold text-[#00e87a] ml-1">+ R$ 70,00/mês</span>
-                      <span className="text-xs font-bold text-black bg-[#00e87a] px-2.5 py-1 rounded ml-2">PAGAMENTO ÚNICO</span>
+                      <span className="text-xs font-bold text-black bg-[#00e87a] px-2.5 py-1 rounded ml-2 whitespace-nowrap">PAGAMENTO ÚNICO</span>
                     </div>
                     <div className="text-xs text-[#00e87a] font-semibold mt-2">Pagamento único + R$ 70,00/mês de suporte • Acesso vitalício</div>
                   </div>
@@ -530,7 +530,7 @@ export default function SystemSection() {
                       <div className="w-5 h-5 rounded-full bg-[#00e87a] text-black flex items-center justify-center shrink-0 font-bold">
                         <Check className="w-3.5 h-3.5 stroke-[3]" />
                       </div>
-                      <span><strong>Tudo do Vitalício +</strong></span>
+                      <span><strong>Tudo do Completo +</strong></span>
                     </div>
                     <div className="flex items-center gap-3">
                       <div className="w-5 h-5 rounded-full bg-[#00e87a] text-black flex items-center justify-center shrink-0 font-bold">
@@ -572,7 +572,7 @@ export default function SystemSection() {
                 </div>
 
                 <a
-                  href="https://wa.me/5511954968942"
+                  href="https://wa.me/5511954968942?text=Ol%C3%A1%20Castor%21%20Quero%20o%20MultiOS%20Pro%20com%20IA%20e%20suporte%20%28R%24239%20%2B%20R%2470/m%C3%AAs%29.%20Pode%20me%20passar%20como%20adquiro%3F"
                   target="_blank"
                   rel="noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 py-4 px-6 rounded-2xl bg-[#00e87a] hover:bg-[#00e87a]/90 text-black font-extrabold text-base transition-all hover:scale-[1.02] active:scale-[0.98] shadow-[0_0_20px_rgba(0,232,122,0.3)]"
@@ -590,7 +590,7 @@ export default function SystemSection() {
           <div className="bg-[#121417] border border-white/10 rounded-2xl p-6 text-center max-w-2xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-4">
             <ShieldCheck className="w-8 h-8 text-[#00e87a] shrink-0" />
             <div className="text-left">
-              <div className="font-bold text-white text-sm">Acesso vitalício, sem mensalidade</div>
+              <div className="font-bold text-white text-sm">Lite e Completo: acesso vitalício, sem mensalidade</div>
               <div className="text-xs text-zinc-400">Funciona online e em rede para acompanhar todas as suas lojas, com suporte humanizado no plano Pro.</div>
             </div>
           </div>
